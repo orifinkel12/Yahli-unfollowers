@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מי לא עוקב אחריי בחזרה</title>
+<meta name="claude:search" content="כלי בעברית שמשווה את קובץ הנתונים של אינסטגרם ומראה את מי אתם עוקבים שלא עוקב אחריכם בחזרה. מעלים את קובץ ה-ZIP שמורידים מאינסטגרם, והרשימה מתחלקת לאנשים פרטיים ולעסקים ומשפיענים, עם קישור לכל פרופיל ומחיקה מהרשימה אחרי שמורידים עוקב. ההוראות מוצגות כמו מסכי ההגדרות של אינסטגרם, בעברית ובאנגלית. עיצוב רך בגווני ורוד ושזיף, הכול רץ בדפדפן בלי סיסמה. דומה לאפליקציות unfollowers ו-follow checker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff5f3,#1a1220);--surf:light-dark(#ffffff,#251a2c);--sunk:light-dark(#fbe6e1,#31213a);
+--ink:light-dark(#2a1830,#f7eaf0);--mute:light-dark(#6e5a68,#bfaab8);--line:light-dark(#f0d4cd,#3d2c46);
+--acc:light-dark(#c8326b,#ff7fa8);--acc-ink:light-dark(#a82558,#ff8fb3);--on-acc:light-dark(#fff,#2a0f1c);--acc2:light-dark(#6b4bb8,#bba4f6);
+--shadow:0 1px 2px rgb(60 20 40/.06),0 8px 24px -12px rgb(60 20 40/.22);--r:20px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+::selection{background:var(--acc);color:var(--on-acc)}
+main{max-width:720px;margin:0 auto;padding:0 18px 80px}
+h1,h2,h3{font-family:Fredoka,Assistant,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:12px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border:0;border-radius:999px;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:17px;text-decoration:none;cursor:pointer}
+.btn.quiet{background:transparent;color:var(--acc);min-height:44px;padding:0 12px;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 7h11l-3-3M17 17H6l3 3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/></symbol>
+  <symbol id="i-boxon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" fill="currentColor"/><path d="M8 12.5l3 3 5-6" stroke="var(--on-acc)"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17.5v.01"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<style>
+header{padding:44px 0 20px}
+header h1{font-size:clamp(34px,8.5vw,50px)}
+header p{margin:12px 0 0;color:var(--mute);font-size:18px;max-width:34ch}
+.up{background:var(--surf);border-radius:var(--r);box-shadow:var(--shadow);padding:22px;display:grid;gap:14px;transition:background .2s}
+.up.over{background:var(--sunk)}
+.up-top{display:flex;gap:14px;align-items:center}
+.badge{flex:none;width:56px;height:56px;border-radius:18px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,#f5a524,#e1306c 45%,#8a3ab9)}
+.badge svg{width:30px;height:30px}
+.up h2{font-size:22px}
+.up-top p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.up .btn{width:100%}
+.vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip-path:inset(50%)}
+.vh:focus-visible+label{outline:3px solid var(--acc);outline-offset:3px}
+.drag{display:none}
+@media (hover:hover){.drag{display:inline}}
+.up-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px}
+#status{margin:0;font-size:15px;color:var(--mute)}
+#status:empty{display:none}
+#status.err{color:var(--acc);font-weight:600}
+.privacy{display:flex;gap:8px;align-items:center;margin:14px 4px 0;font-size:14px;color:var(--mute)}
+.privacy svg{width:16px;height:16px}
+</style>
+<main>
+<header>
+  <h1>יהלי, האתר הזה בשבילך</h1>
+  <p>מעלים את הקובץ שאינסטגרם שולחת, ורואים מי לא עוקב בחזרה.</p>
+</header>
+
+<section class="up" id="drop" aria-label="העלאת הקובץ">
+  <div class="up-top">
+    <span class="badge" aria-hidden="true"><svg class="i"><use href="#i-ig"/></svg></span>
+    <div>
+      <h2>העלאת הקובץ מאינסטגרם</h2>
+      <p>קובץ ה-ZIP כמו שהוא<span class="drag">, אפשר גם לגרור לכאן</span></p>
+    </div>
+  </div>
+  <input type="file" id="file" class="vh" accept=".zip,.json,.html,application/zip,application/json,text/html" multiple>
+  <label class="btn" for="file"><svg class="i"><use href="#i-up"/></svg>בחירת קובץ</label>
+    <div class="up-foot">
+    <a class="btn quiet" href="#how">עוד אין קובץ? ככה מורידים</a>
+    <button class="btn quiet" id="demo" type="button">ניסיון עם נתוני דוגמה</button>
+  </div>
+  <p id="status" role="status"></p>
+</section>
+<p class="privacy"><svg class="i"><use href="#i-lock"/></svg>הקובץ נקרא רק בטלפון עצמו. הוא לא נשלח לשום מקום, ולא צריך סיסמה.</p>
+
+<style>
+#results{margin-top:36px}
+#results[hidden]{display:none}
+.sum{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-family:Assistant,sans-serif}
+.meta-line{margin:6px 0 16px;color:var(--mute);font-size:15px}
+.sum b{font-family:Fredoka,sans-serif;font-weight:600;font-size:clamp(40px,11vw,56px);line-height:1;color:var(--acc);font-variant-numeric:tabular-nums}
+.sum span{font-size:18px;font-weight:600}
+.tabs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.7fr);gap:4px;background:var(--sunk);padding:4px;border-radius:16px;margin-bottom:12px}
+.tabs button{min-height:48px;border:0;border-radius:12px;background:transparent;font-weight:600;font-size:15px;line-height:1.2;padding:4px 6px;color:var(--mute)}
+.tabs button[aria-selected=true]{background:var(--surf);color:var(--ink);box-shadow:0 1px 3px rgb(0 0 0/.12)}
+.tabs .n{display:block;font-weight:400;font-size:13px;font-variant-numeric:tabular-nums}
+.tabs [aria-selected=true] .n{color:var(--acc)}
+.tools{display:flex;gap:8px;margin-bottom:8px}
+.search{flex:1;position:relative}
+.search svg{position:absolute;inset-inline-start:14px;top:50%;translate:0 -50%;color:var(--mute);width:18px;height:18px}
+.search input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:14px;background:var(--surf);padding:0 14px;padding-inline-start:42px;font-size:16px}
+.tools select{min-height:46px;border:1px solid var(--line);border-radius:14px;background:var(--surf);padding:0 10px;font-size:15px;max-width:42%}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;min-height:44px}
+.bar p{margin:0;font-size:14px;color:var(--mute)}
+.bar .btn{flex:none;font-size:15px;margin-inline-start:auto}
+#list{list-style:none;margin:0;padding:0;background:var(--surf);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+#list li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;column-gap:12px;row-gap:10px;padding:14px;border-top:1px solid var(--line)}
+#list li:first-child{border-top:0}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:Fredoka,sans-serif;font-weight:600;font-size:18px;text-transform:uppercase}
+.who a{display:block;color:var(--ink);font-weight:700;text-decoration:none;direction:ltr;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.who a:hover{color:var(--acc)}
+.meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:2px}
+.meta small{color:var(--mute);font-size:13px}
+.tag{display:inline-flex;align-items:center;gap:4px;min-height:30px;border:0;border-radius:999px;padding:0 10px;font-size:13px;font-weight:600;background:var(--sunk);position:relative}
+.tag::after{content:"";position:absolute;inset:-7px -2px}
+.tag svg{width:14px;height:14px}
+.tag.p{color:var(--acc-ink)}.tag.b{color:var(--acc2)}
+.tag i{font-style:normal;font-weight:400;opacity:.8}
+.acts{grid-column:2;display:flex;gap:10px;flex-wrap:wrap}
+.act{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;font-size:15px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--surf);color:var(--ink)}
+.act svg{width:17px;height:17px}
+.act.go{border-color:transparent;background:var(--sunk);color:var(--acc-ink)}
+.act:hover{border-color:var(--acc)}
+.howto{margin:0 2px 10px;font-size:15px}
+#gone{margin-top:14px;background:var(--surf);border-radius:16px;box-shadow:var(--shadow);padding:0 14px}
+#gone summary{min-height:48px;display:flex;align-items:center;font-weight:600;cursor:pointer;color:var(--mute)}
+#gone ul{list-style:none;margin:0;padding:0}
+#gone li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);min-height:48px}
+#gone li span{direction:ltr;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#gone li button,#restore{min-height:44px;border:0;background:none;color:var(--acc-ink);font-weight:700;padding:0 6px}
+#restore{display:block;margin:4px auto 6px}
+#list li.empty{display:block;text-align:center;color:var(--mute);padding:36px 16px}
+#more{margin:12px auto 0;display:flex}
+#more[hidden]{display:none}
+.hint{margin:12px 4px 0;font-size:14px;color:var(--mute)}
+.hint svg{width:15px;height:15px;vertical-align:-2px;color:var(--ink)}
+#toast{position:fixed;inset-inline:16px;bottom:calc(16px + env(safe-area-inset-bottom));margin:0 auto;max-width:440px;display:flex;gap:12px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);border-radius:16px;padding:8px;padding-inline-start:16px;box-shadow:0 12px 30px -10px rgb(0 0 0/.45);z-index:5;font-size:15px;transition:opacity .2s,translate .2s}
+#toast[hidden]{display:flex;opacity:0;translate:0 12px;pointer-events:none;visibility:hidden;transition:opacity .2s,translate .2s,visibility 0s .2s}
+#toast span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#toast button{flex:none;min-height:40px;border:0;border-radius:12px;padding:0 14px;background:var(--acc);color:var(--on-acc);font-weight:700}
+</style>
+<section id="results" hidden aria-label="התוצאות">
+  <h2 class="sum"><b id="sNot"></b><span>לא עוקבים בחזרה</span></h2><p class="meta-line" id="sMeta"></p>
+  <div class="tabs" role="tablist" aria-label="סוג חשבון">
+    <button role="tab" data-t="a" aria-selected="true">הכול<span class="n" id="cA"></span></button>
+    <button role="tab" data-t="p" aria-selected="false">אנשים<span class="n" id="cP"></span></button>
+    <button role="tab" data-t="b" aria-selected="false">עסקים ומשפיענים<span class="n" id="cB"></span></button>
+  </div>
+  <div class="tools">
+    <label class="search"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="חיפוש שם משתמש" aria-label="חיפוש שם משתמש"></label>
+    <select id="sort" aria-label="מיון">
+      <option value="new">החדשים קודם</option>
+      <option value="old">הוותיקים קודם</option>
+      <option value="az">לפי א״ב</option>
+    </select>
+  </div>
+  <div class="bar">
+    <p id="demoNote" hidden>אלה נתוני דוגמה מומצאים</p>
+    <button class="btn quiet" id="copy" type="button"><svg class="i"><use href="#i-copy"/></svg><span>העתקת הרשימה</span></button>
+  </div>
+  <p class="howto">פותחים את הפרופיל, מורידים עוקב באינסטגרם, ואז נוגעים ב״הורדתי״ והשם יורד מהרשימה.</p>
+  <ul id="list"></ul>
+  <button class="btn quiet" id="more" type="button" hidden>הצגת עוד</button>
+  <details id="gone" hidden><summary id="goneSum"></summary><ul id="goneList"></ul><button class="btn quiet" id="restore" type="button">החזרת כולם לרשימה</button></details>
+  <p class="hint">הסוג של כל חשבון הוא ניחוש לפי שם המשתמש, כי אינסטגרם לא שומרת אותו בקובץ. אם הניחוש שגוי, נוגעים בתגית והחשבון עובר לקבוצה השנייה.</p>
+</section>
+<div id="toast" role="status" hidden><span id="toastMsg"></span><button id="undo" type="button">ביטול</button></div>
+
+<style>
+#how{margin-top:52px;scroll-margin-top:16px}
+#how h2{font-size:clamp(28px,7vw,36px)}
+#how>p{color:var(--mute);margin:8px 0 22px;max-width:40ch}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:24px;counter-reset:s}
+ol.steps>li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px}
+ol.steps>li::before{content:counter(s);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--on-acc);font-family:Fredoka,sans-serif;font-weight:600;font-size:16px}
+.say{margin:3px 0 10px;font-weight:600;line-height:1.45}
+.screen{list-style:none;margin:0;padding:0;background:var(--surf);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.screen li{display:flex;align-items:center;gap:12px;padding:11px 14px;border-top:1px solid var(--line)}
+.screen li:first-child{border-top:0}
+.screen .t{flex:1;display:grid;line-height:1.3}
+.screen .he{font-weight:700}
+.screen .en{direction:ltr;text-align:right;font-size:14px;color:var(--mute)}
+.screen .v{color:var(--acc);font-weight:700}
+.screen svg{color:var(--mute);width:18px;height:18px}
+.screen .on{background:var(--sunk)}
+.screen .on svg{color:var(--acc);width:22px;height:22px}
+.screen .on .he{color:var(--acc-ink)}
+.screen .off{opacity:.62}
+.screen .off svg{width:22px;height:22px}
+.screen .off .he{text-decoration:line-through;text-decoration-thickness:1.5px}
+.warn{display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;padding:12px 14px;border-radius:14px;border:2px solid var(--acc);background:var(--surf)}
+.warn svg{color:var(--acc);width:22px;height:22px;margin-top:2px}
+.warn p{margin:0;font-size:15px;line-height:1.5}
+.warn bdi{direction:ltr;white-space:nowrap;font-weight:700}
+.screen .go{background:var(--sunk)}
+.screen .go .he{color:var(--acc-ink)}
+.lost{margin-top:10px;border-radius:14px;background:var(--sunk);padding:0 14px}
+.lost summary{min-height:46px;display:flex;align-items:center;font-weight:700;color:var(--acc-ink);cursor:pointer}
+.lost ul{margin:0 0 12px;padding-inline-start:18px;font-size:15px}
+.lost li{margin-bottom:8px}
+.lost a{color:var(--acc-ink);font-weight:700;direction:ltr;unicode-bidi:isolate}
+.lost .en{direction:ltr;unicode-bidi:isolate}
+.tips{margin-top:34px;padding:18px 20px;border-radius:var(--r);background:var(--sunk)}
+.tips h3{font-size:20px;margin-bottom:8px}
+.tips ul{margin:0;padding-inline-start:20px}
+.tips li{margin-bottom:6px;font-size:16px}
+.tips li::marker{color:var(--acc)}
+.tips .en{direction:ltr;unicode-bidi:isolate}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--mute)}
+</style>
+<section id="how">
+  <h2>איך מורידים את הקובץ</h2>
+  <p>מזמינים אותו פעם אחת באפליקציה של אינסטגרם, ואינסטגרם שולחת מייל כשהוא מוכן.</p>
+  <ol class="steps" id="steps"></ol>
+  <div class="tips">
+    <h3>טוב לדעת</h3>
+    <ul>
+      <li>הקובץ מוכן בדרך כלל תוך כמה דקות, לפעמים אחרי כמה שעות. אפשר להוריד אותו רק במשך כמה ימים.</li>
+      <li>באייפון הקובץ נשמר באפליקציית ״קבצים״, ומשם בוחרים אותו כאן.</li>
+      <li>גם קובץ בפורמט HTML יעבוד.</li>
+      <li>השמות באנגלית לקוחים מההסברים של אינסטגרם. התרגום לעברית באפליקציה עשוי להיות קצת שונה.</li>
+      <li>בגרסאות ישנות של האפליקציה הכפתור נקרא ״הורדת המידע שלך״ (<span class="en">Download your information</span>), ואחריו ״חלק מהמידע שלך״ (<span class="en">Some of your information</span>).</li>
+    </ul>
+  </div>
+</section>
+<footer>לא קשור לאינסטגרם או ל-Meta. האתר רק קורא קובץ שהורד מאינסטגרם.</footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icon=n=>`<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+
+/* ---------- steps, drawn like Instagram's settings screens ---------- */
+const STEPS=[
+  {say:'בפרופיל באינסטגרם נוגעים בתפריט ☰ למעלה. במסך ההגדרות, השורה הראשונה היא חשבון Meta, עם הלוגו של Meta.',rows:[
+    {he:'התפריט',en:'Menu',ic:'menu'},{he:'הגדרות ופעילות',en:'Settings and activity'},{he:'חשבון Meta',en:'Meta Account',go:1}],help:true},
+  {say:'בחשבון Meta נכנסים לייצוא המידע.',rows:[
+    {he:'המידע וההרשאות שלך',en:'Your information and permissions'},{he:'ייצוא המידע שלך',en:'Export your information',go:1}]},
+  {say:'יוצרים ייצוא חדש, בוחרים את פרופיל האינסטגרם ושולחים אותו לטלפון.',rows:[
+    {he:'יצירת ייצוא',en:'Create export'},{he:'פרופיל האינסטגרם שלך',en:'Your Instagram profile'},{he:'ייצוא למכשיר',en:'Export to device',go:1}]},
+  {say:'נכנסים להתאמה אישית של המידע.',rows:[
+    {he:'התאמה אישית של המידע',en:'Customize information',go:1}]},
+  {say:'מבטלים את כל הסימונים, ומשאירים רק את עוקבים ונעקבים.',warn:true,rows:[
+    {he:'עוקבים ונעקבים',en:'Followers and following',on:1},
+    {he:'הודעות',en:'Messages',off:1},{he:'פוסטים',en:'Posts',off:1},{he:'תגובות',en:'Comments',off:1},{he:'לייקים',en:'Likes',off:1},
+    {he:'וכל השאר, בכל הקבוצות',en:'Everything else, in every section',off:1},
+    {he:'שמירה',en:'Save',go:1}]},
+  {say:'מגדירים את הקובץ ומתחילים.',rows:[
+    {he:'טווח תאריכים',en:'Date range',v:'כל הזמנים',ven:'All time'},{he:'פורמט',en:'Format',v:'JSON',ven:'JSON'},{he:'התחלת הייצוא',en:'Start export',go:1}]},
+  {say:'כשמגיע המייל או ההתראה, חוזרים לאותו מסך ומורידים. את ה-ZIP מעלים לכאן כמו שהוא, בלי לפתוח אותו.',rows:[
+    {he:'הורדה',en:'Download',go:1}]}
+];
+const WARN=`<div class="warn">${icon('alert')}<p><b>זה השלב הכי חשוב.</b> אינסטגרם מסמנת הכול מראש. צריך לעבור על כל הרשימה ולבטל כל סימון, חוץ מ<b>עוקבים ונעקבים</b>. באנגלית השורה נקראת <bdi>Followers and following</bdi>, וכל השאר צריך להיות ריק. אם משאירים עוד דברים, הקובץ יהיה ענק, ייקח שעות או ימים, ויכלול גם הודעות ותמונות.</p></div>`;
+const HELP=`<details class="lost"><summary>לא מוצאים את חשבון Meta?</summary><ul>
+  <li>זו השורה הראשונה במסך ״הגדרות ופעילות״, מתחת לכותרת ״החשבון שלך״. בגרסאות קודמות היא נקראה ״מרכז החשבונות״ (<bdi class="en">Accounts Center</bdi>).</li>
+  <li>בראש מסך ההגדרות יש שורת חיפוש. כותבים בה ״ייצוא״ או ״הורדת המידע״. באנגלית: <bdi class="en">export</bdi></li>
+  <li>בגרסאות ישנות: ״הפעילות שלך״ ואז ״הורדת המידע שלך״. באנגלית: <bdi class="en">Your activity → Download your information</bdi></li>
+  <li>אפשר גם מהדפדפן: נכנסים ל־<a href="https://accountscenter.instagram.com/" target="_blank" rel="noopener">accountscenter.instagram.com</a>, מתחברים לאינסטגרם וממשיכים משלב 2.</li>
+</ul></details>`;
+$('steps').innerHTML=STEPS.map(s=>`<li><div><p class="say">${s.say}</p>${s.warn?WARN:''}<ul class="screen">${s.rows.map(r=>`<li class="${r.go?'go':''}${r.on?' on':''}${r.off?' off':''}">${r.on?icon('boxon'):r.off?icon('box'):r.ic?icon(r.ic):''}<span class="t"><span class="he">${r.he}${r.v?` <span class="v">${r.v}</span>`:''}</span><span class="en">${r.en}${r.ven?': '+r.ven:''}</span></span>${r.on||r.off?'':icon('chev')}</li>`).join('')}</ul>${s.help?HELP:''}</div></li>`).join('');
+
+let tags=store.get('nfb.tags',{});
+let removed=store.get('nfb.removed',{});
+let data=null,tab='a',shown=60,isDemo=false;
+const saveRemoved=()=>{if(!isDemo)store.set('nfb.removed',removed)};
+const live=()=>data.not.filter(r=>!removed[r.u]);
+
+/* ---------- reading the export ---------- */
+const isFollowers=p=>/(^|\/)followers(_\d+)?\.(json|html)$/i.test(p);
+const isFollowing=p=>/(^|\/)following\.(json|html)$/i.test(p);
+function userFromHref(h){const m=String(h||'').match(/instagram\.com\/(?:_u\/)?([^/?#]+)/i);return m?m[1]:''}
+function fromJson(txt){
+  const out=[];let j;try{j=JSON.parse(txt)}catch(e){return out}
+  (function walk(n){
+    if(Array.isArray(n)){n.forEach(walk);return}
+    if(n&&typeof n==='object'){
+      if(Array.isArray(n.string_list_data)){
+        const s=n.string_list_data[0]||{};
+        const u=s.value||n.title||userFromHref(s.href);
+        if(u)out.push({u:u.toLowerCase(),t:s.timestamp||0});
+        return;
+      }
+      Object.values(n).forEach(walk);
+    }
+  })(j);
+  return out;
+}
+function fromHtml(txt){
+  const doc=new DOMParser().parseFromString(txt,'text/html'),out=[];
+  doc.querySelectorAll('a[href*="instagram.com"]').forEach(a=>{
+    const u=(userFromHref(a.getAttribute('href'))||a.textContent).trim();
+    if(u)out.push({u:u.toLowerCase(),t:0});
+  });
+  return out;
+}
+const parse=(name,txt)=>/\.json$/i.test(name)?fromJson(txt):fromHtml(txt);
+
+async function handleFiles(files){
+  setStatus('קורא את הקובץ…');
+  const fol=[],ing=[];
+  try{
+    for(const f of files){
+      if(/\.zip$/i.test(f.name)||f.type.includes('zip')){
+        if(!window.JSZip)throw new Error('nozip');
+        const zip=await JSZip.loadAsync(f);
+        for(const p of Object.keys(zip.files)){
+          if(isFollowers(p))fol.push(...parse(p,await zip.files[p].async('string')));
+          else if(isFollowing(p))ing.push(...parse(p,await zip.files[p].async('string')));
+        }
+      }else{
+        const txt=await f.text();
+        if(isFollowers(f.name))fol.push(...parse(f.name,txt));
+        else if(isFollowing(f.name))ing.push(...parse(f.name,txt));
+      }
+    }
+  }catch(e){setStatus(e.message==='nozip'?'פתיחת ה-ZIP לא נטענה. מרעננים את הדף, או מחלצים את הקובץ ומעלים את followers ו-following.':'הקובץ לא נקרא. צריך את הקובץ שהורד מאינסטגרם.',true);return}
+  if(!ing.length&&!fol.length){setStatus('זה לא הקובץ מאינסטגרם. צריך את קובץ ה-ZIP שמגיע מייצוא המידע, לפי ההוראות למטה.',true);return}
+  if(!ing.length){setStatus('אין בקובץ את רשימת הנעקבים (following). בהורדה צריך לסמן ״עוקבים ונעקבים״.',true);return}
+  if(!fol.length){setStatus('אין בקובץ את רשימת העוקבים (followers). כשמעלים קבצים בודדים צריך גם את followers_1.',true);return}
+  isDemo=false;tags=store.get('nfb.tags',{});removed=store.get('nfb.removed',{});
+  build(fol,ing);store.set('nfb.data',data);setStatus('');
+}
+
+/* ---------- guessing account type ---------- */
+const SHORT=new Set('shop store official co il tv fm app inc ltd news club gym spa bar cafe lab studio art design media hub brand mag tlv israel online group team world live daily'.split(' '));
+const LONG='official boutique studio design beauty salon restaurant magazine media agency academy fitness records photography gallery market kitchen bakery fashion clothing jewel travel israel events podcast store shop brand cosmetic nails lashes makeup coffee pizza burger sushi hotel tattoo wedding furniture decor flowers chef food recipe collection telaviv music films production foundation university college school center centre clinic'.split(' ');
+function guess(u){
+  const tokens=u.split(/[._\d]+/).filter(Boolean);
+  if(tokens.some(t=>SHORT.has(t)))return 'b';
+  if(LONG.some(k=>u.includes(k)))return 'b';
+  return 'p';
+}
+const typeOf=r=>tags[r.u]||guess(r.u);
+
+/* ---------- build + render ---------- */
+function build(fol,ing){
+  const followers=new Set(fol.map(x=>x.u));
+  const seen=new Set(),not=[];
+  for(const x of ing){if(seen.has(x.u))continue;seen.add(x.u);if(!followers.has(x.u))not.push(x)}
+  data={following:seen.size,followers:followers.size,not};
+  shown=60;
+  $('results').hidden=false;render();
+  $('results').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+}
+const nf=n=>n.toLocaleString('he-IL');
+const COLORS=['#b02a5e','#5f40a8','#a34f24','#256c91','#953570','#356b44','#7646a3','#9c3a30'];
+const col=u=>COLORS[[...u].reduce((a,c)=>a+c.charCodeAt(0),0)%COLORS.length];
+const fmtDate=t=>t?new Date(t*1000).toLocaleDateString('he-IL',{month:'long',year:'numeric'}):'';
+function current(){
+  const q=$('q').value.trim().toLowerCase().replace(/^@/,'');
+  const rows=live().filter(r=>(tab==='a'||typeOf(r)===tab)&&(!q||r.u.includes(q)));
+  const s=$('sort').value;
+  return rows.sort(s==='az'?(a,b)=>a.u.localeCompare(b.u):s==='old'?(a,b)=>a.t-b.t:(a,b)=>b.t-a.t);
+}
+function render(){
+  if(!data)return;
+  const L=live(),p=L.filter(r=>typeOf(r)==='p').length,nRm=data.not.length-L.length;
+  $('demoNote').hidden=!isDemo;
+  $('sNot').textContent=nf(L.length);
+  $('sMeta').textContent=`מתוך ${nf(data.following)} חשבונות במעקב. לחשבון יש ${nf(data.followers)} עוקבים.`;
+  $('cP').textContent=nf(p);$('cB').textContent=nf(L.length-p);$('cA').textContent=nf(L.length);
+  const rows=current();
+  $('list').innerHTML=rows.length?rows.slice(0,shown).map(r=>{
+    const t=typeOf(r),lab=t==='b'?'עסק / משפיען':'אדם',u=esc(r.u),d=fmtDate(r.t),href=`https://www.instagram.com/${encodeURIComponent(r.u)}/`;
+    return `<li><span class="av" style="background:${col(r.u)}" aria-hidden="true">${esc(r.u.replace(/[^a-z0-9]/g,'')[0]||'@')}</span>
+      <div class="who"><a href="${href}" target="_blank" rel="noopener">@${u}</a>
+        <div class="meta"><button class="tag ${t}" type="button" data-u="${u}" aria-label="${lab}${tags[r.u]?'':', לפי ניחוש'}. העברה לקבוצה השנייה">${tags[r.u]?'':'<i>ניחוש:</i> '}${lab}${icon('swap')}</button>${d?`<small>במעקב מאז ${esc(d)}</small>`:''}</div></div>
+      <div class="acts">
+        <a class="act go" href="${href}" target="_blank" rel="noopener" aria-label="פתיחת הפרופיל של @${u} באינסטגרם">${icon('ext')}לפרופיל</a>
+        <button class="act rm" type="button" data-rm="${u}" aria-label="הורדתי עוקב ל-@${u}, מחיקה מהרשימה">${icon('check')}הורדתי</button>
+      </div></li>`;
+  }).join(''):`<li class="empty">${L.length?'אין כאן אף אחד שמתאים לחיפוש':data.not.length?'כל השמות טופלו. הרשימה ריקה':'כולם עוקבים בחזרה'}</li>`;
+  $('more').hidden=rows.length<=shown;
+  $('gone').hidden=!nRm;
+  $('goneSum').textContent=nRm===1?'שם אחד ירד מהרשימה':`${nf(nRm)} שמות ירדו מהרשימה`;
+  $('goneList').innerHTML=data.not.filter(r=>removed[r.u]).map(r=>`<li><span>@${esc(r.u)}</span><button type="button" data-back="${esc(r.u)}">החזרה</button></li>`).join('');
+}
+function setStatus(msg,err){const s=$('status');s.textContent=msg;s.classList.toggle('err',!!err)}
+
+/* ---------- events ---------- */
+$('file').addEventListener('change',e=>{if(e.target.files.length)handleFiles([...e.target.files]);e.target.value=''});
+const drop=$('drop');
+['dragenter','dragover'].forEach(x=>drop.addEventListener(x,e=>{e.preventDefault();drop.classList.add('over')}));
+['dragleave','drop'].forEach(x=>drop.addEventListener(x,e=>{e.preventDefault();drop.classList.remove('over')}));
+drop.addEventListener('drop',e=>{if(e.dataTransfer.files.length)handleFiles([...e.dataTransfer.files])});
+document.querySelector('.tabs').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  tab=b.dataset.t;shown=60;
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  render();
+});
+$('q').addEventListener('input',()=>{shown=60;render()});
+$('sort').addEventListener('change',render);
+$('more').addEventListener('click',()=>{shown+=100;render()});
+let lastRm=null,toastT;
+$('list').addEventListener('click',e=>{
+  const x=e.target.closest('.rm');
+  if(x){
+    lastRm=x.dataset.rm;removed[lastRm]=1;saveRemoved();render();
+    $('toastMsg').innerHTML=`<bdi>@${esc(lastRm)}</bdi> ירד מהרשימה`;$('toast').hidden=false;
+    clearTimeout(toastT);toastT=setTimeout(()=>$('toast').hidden=true,5000);
+    return;
+  }
+  const b=e.target.closest('.tag');if(!b)return;
+  const u=b.dataset.u;
+  tags[u]=typeOf({u})==='b'?'p':'b';
+  if(tags[u]===guess(u))delete tags[u];
+  if(!isDemo)store.set('nfb.tags',tags);
+  render();
+});
+$('undo').addEventListener('click',()=>{if(lastRm){delete removed[lastRm];saveRemoved();render()}$('toast').hidden=true});
+$('restore').addEventListener('click',()=>{removed={};saveRemoved();render()});
+$('goneList').addEventListener('click',e=>{const b=e.target.closest('[data-back]');if(!b)return;delete removed[b.dataset.back];saveRemoved();render()});
+$('copy').addEventListener('click',async()=>{
+  const lab=$('copy').querySelector('span'),txt=current().map(r=>'@'+r.u).join('\n');
+  try{await navigator.clipboard.writeText(txt);lab.textContent='הועתק'}catch(e){lab.textContent='ההעתקה נחסמה'}
+  setTimeout(()=>lab.textContent='העתקת הרשימה',1800);
+});
+$('demo').addEventListener('click',()=>{
+  const now=Math.floor(Date.now()/1000),day=86400;
+  const ing='noa.levi,yoni_cohen,tamar.photography,cafe_shapira,dana.b,official_runners_il,shir_ben_david,urban.boutique,itay.m,maya_travels,the.daily.chef,roni_k,omer.music,sweet_bakery_tlv,gal.avraham,lior_design_studio,avigail.r,ben_sasson'.split(',');
+  const fol='noa.levi,dana.b,itay.m,roni_k,friend_a,friend_b'.split(',');
+  isDemo=true;tags={};removed={};setStatus('');
+  build(fol.map(u=>({u,t:0})),ing.map((u,i)=>({u,t:now-i*37*day})));
+});
+addEventListener('claude:export',e=>{if(data)e.detail.setRows('#list',current().map(r=>({'שם משתמש':'@'+r.u,'סוג':typeOf(r)==='b'?'עסק / משפיען':'פרטי','קישור':'https://www.instagram.com/'+r.u+'/','עוקבים מאז':fmtDate(r.t)})))});
+
+const saved=store.get('nfb.data',null);
+if(saved&&saved.not){data=saved;$('results').hidden=false;render()}
+}
+</script>
+</body>
+</html>
